@@ -1,0 +1,8 @@
+{"id":"t_0001","calls":null}
+{"id":"t_0002","calls":[{"name":"factorial","arguments":{"n":75}},{"name":"find_peak_element","arguments":{"nums":[30,80]}}]}
+{"id":"t_0003","calls":null}
+{"id":"t_0004","calls":[{"name":"risk","arguments":{"symbol":"BIL","dp":"2","country":"Spain"}}]}
+{"id":"t_0005","calls":[{"name":"domain_name","arguments":{"domain_name":"google.com"}},{"name":"get_country_population","arguments":{"country":"USA"}}]}
+{"id":"t_0006","calls":null}
+{"id":"t_0007","calls":[]}
+{"id":"t_0008","calls":[{"name":"prime_factorization","arguments":{"number":180}}]}
