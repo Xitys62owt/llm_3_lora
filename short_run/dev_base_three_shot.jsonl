@@ -1,0 +1,8 @@
+{"id":"d_0001","calls":[{"name":"aroon","arguments":{"symbol":"0x55d398326f99059fF775485246999027B3197955","interval":"1min","format":"json","time_period":14,"outputsize":30}}]}
+{"id":"d_0002","calls":[]}
+{"id":"d_0003","calls":[{"name":"bacterial_growth","arguments":{"initial_population":1000,"growth_rate":0.05,"time":30}}]}
+{"id":"d_0004","calls":[{"name":"loginuser","arguments":{"username":"jane_doe","password":"strong_password"}},{"name":"get_case_by_id","arguments":{"is_id":"987654"}}]}
+{"id":"d_0005","calls":[{"name":"linecount_linecount","arguments":{"linecount":20}}]}
+{"id":"d_0006","calls":[{"name":"find_first_non_repeating_char","arguments":{"s":"aabcc"}}]}
+{"id":"d_0007","calls":[{"name":"find_first_non_repeating_char","arguments":{"s":"Hello, World!"}}]}
+{"id":"d_0008","calls":[{"name":"facilities_lookup","arguments":{"state":"Lagos","type":"hospital","limit":"5"}}]}

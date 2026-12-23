@@ -1,0 +1,8 @@
+{"id":"d_0001","calls":null}
+{"id":"d_0002","calls":[]}
+{"id":"d_0003","calls":[{"name":"bacterial_growth","arguments":{"initial_population":1000,"growth_rate":0.05,"time":30}}]}
+{"id":"d_0004","calls":[{"name":"loginuser","arguments":{"username":"jane_doe","password":"strong_password"}},{"name":"get_case_by_id","arguments":{"is_id":"987654"}}]}
+{"id":"d_0005","calls":[{"name":"linecount_linecount","arguments":{"linecount":20}}]}
+{"id":"d_0006","calls":[{"name":"count_vowels","arguments":{"text":"aabcc"}}]}
+{"id":"d_0007","calls":null}
+{"id":"d_0008","calls":null}
