@@ -1,0 +1,202 @@
+{
+  "smoke": true,
+  "selected_adapter": "lora8_attention",
+  "test_valid_shares": {
+    "test_answers_base": 0.625,
+    "test_answers": 0.625
+  },
+  "experiments": [
+    {
+      "trainable_params": 0,
+      "train_minutes": 0.0,
+      "peak_memory_gb": 0.0,
+      "name": "base_zero_shot",
+      "dev_accuracy": 0.5,
+      "dev": {
+        "n": 8,
+        "accuracy": 0.5,
+        "name_accuracy": 0.5,
+        "valid_share": 0.625,
+        "missing": 0,
+        "duplicates": 0,
+        "extra_ids": 0,
+        "by_group": {
+          "с инструментом": [
+            0.5,
+            6
+          ],
+          "без инструмента": [
+            0.5,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "trainable_params": 0,
+      "train_minutes": 0.0,
+      "peak_memory_gb": 0.0,
+      "name": "base_three_shot",
+      "dev_accuracy": 0.625,
+      "dev": {
+        "n": 8,
+        "accuracy": 0.625,
+        "name_accuracy": 0.625,
+        "valid_share": 1.0,
+        "missing": 0,
+        "duplicates": 0,
+        "extra_ids": 0,
+        "by_group": {
+          "с инструментом": [
+            0.6666666666666666,
+            6
+          ],
+          "без инструмента": [
+            0.5,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "lora8_attention",
+      "rank": 8,
+      "alpha": 16,
+      "scope": "attention",
+      "quantized": false,
+      "trainable_params": 2757120,
+      "train_minutes": 4.33763949245,
+      "peak_memory_gb": 4.587827712,
+      "steps": 1,
+      "train_rows": 40,
+      "negative_rows": 8,
+      "dropped_rows": 0,
+      "device": "Tesla T4",
+      "dev_accuracy": 0.5,
+      "dev": {
+        "n": 8,
+        "accuracy": 0.5,
+        "name_accuracy": 0.5,
+        "valid_share": 0.625,
+        "missing": 0,
+        "duplicates": 0,
+        "extra_ids": 0,
+        "by_group": {
+          "с инструментом": [
+            0.5,
+            6
+          ],
+          "без инструмента": [
+            0.5,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "lora16_attention",
+      "rank": 16,
+      "alpha": 32,
+      "scope": "attention",
+      "quantized": false,
+      "trainable_params": 5514240,
+      "train_minutes": 0.059177149816667905,
+      "peak_memory_gb": 4.609942016,
+      "steps": 1,
+      "train_rows": 40,
+      "negative_rows": 8,
+      "dropped_rows": 0,
+      "device": "Tesla T4",
+      "dev_accuracy": 0.5,
+      "dev": {
+        "n": 8,
+        "accuracy": 0.5,
+        "name_accuracy": 0.5,
+        "valid_share": 0.625,
+        "missing": 0,
+        "duplicates": 0,
+        "extra_ids": 0,
+        "by_group": {
+          "с инструментом": [
+            0.5,
+            6
+          ],
+          "без инструмента": [
+            0.5,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "lora16_all",
+      "rank": 16,
+      "alpha": 32,
+      "scope": "all",
+      "quantized": false,
+      "trainable_params": 10822656,
+      "train_minutes": 0.06931420603333435,
+      "peak_memory_gb": 4.652409344,
+      "steps": 1,
+      "train_rows": 40,
+      "negative_rows": 8,
+      "dropped_rows": 0,
+      "device": "Tesla T4",
+      "dev_accuracy": 0.5,
+      "dev": {
+        "n": 8,
+        "accuracy": 0.5,
+        "name_accuracy": 0.5,
+        "valid_share": 0.625,
+        "missing": 0,
+        "duplicates": 0,
+        "extra_ids": 0,
+        "by_group": {
+          "с инструментом": [
+            0.5,
+            6
+          ],
+          "без инструмента": [
+            0.5,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "qlora16_all",
+      "rank": 16,
+      "alpha": 32,
+      "scope": "all",
+      "quantized": true,
+      "trainable_params": 10822656,
+      "train_minutes": 5.934690047366669,
+      "peak_memory_gb": 2.921723392,
+      "steps": 1,
+      "train_rows": 40,
+      "negative_rows": 8,
+      "dropped_rows": 0,
+      "device": "Tesla T4",
+      "dev_accuracy": 0.25,
+      "dev": {
+        "n": 8,
+        "accuracy": 0.25,
+        "name_accuracy": 0.25,
+        "valid_share": 1.0,
+        "missing": 0,
+        "duplicates": 0,
+        "extra_ids": 0,
+        "by_group": {
+          "с инструментом": [
+            0.0,
+            6
+          ],
+          "без инструмента": [
+            1.0,
+            2
+          ]
+        }
+      }
+    }
+  ]
+}
